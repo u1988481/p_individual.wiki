@@ -1,1 +1,1 @@
-hola
+En aquesta primera pràctica he generat una web de github amb un repositori anomenat p_individual que conté els corresponents fitxers. La he compartit perquè el professor pugui accedir al contingut de la web. També he pujat la web a bas.udg.edu fent ús del FileZila i he creat una "classic token" anant, a GitHub: "Settings" < "Developer settings" < "Personal access tokens".
