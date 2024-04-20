@@ -1,1 +1,3 @@
 Aquesta pràctica m'ha servit per millorar els meus coneixements sobretot de JavaScript. L'Aspecte que m'ha resultat més complicat ha sigut entendre la comunicació de variables i funcions entre scripts. Respecte als punts que demanaven aplicar les opcions seleccionades a la partida, no he trobat que el codi a afegir sigui complicat però sí entendre tot el codi previ. Penso que el fet de tenir tants de scripts és una mica embolicat, però alhora ofereix moltes possibilitats i llibertats per programar.
+
+He modificat l'estil de la pàgina del menú augmentant la mida dels textos i botons i canviant-los de color. He afegit una imatge de fons perquè no sigui tan bàsic.
