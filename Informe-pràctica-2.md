@@ -1,3 +1,7 @@
 Aquesta pràctica m'ha servit per millorar els meus coneixements sobretot de JavaScript. L'Aspecte que m'ha resultat més complicat ha sigut entendre la comunicació de variables i funcions entre scripts. Respecte als punts que demanaven aplicar les opcions seleccionades a la partida, no he trobat que el codi a afegir sigui complicat però sí entendre tot el codi previ. Penso que el fet de tenir tants de scripts és una mica embolicat, però alhora ofereix moltes possibilitats i llibertats per programar.
 
-He modificat l'estil de la pàgina del menú augmentant la mida dels textos i botons i canviant-los de color. He afegit una imatge de fons perquè no sigui tan bàsic.
+He modificat l'estil de la pàgina del menú augmentant la mida dels textos i botons, canviant-los de color i centrant-los. He afegit una imatge de fons perquè no sigui tan bàsic.
+
+Per fer que les cartes es mostrin un temps i després es girin he afegit al memory.js una funció Timeout que té la variable "temps" dins la funció init(). Aquesta variable determina l'estona que es mostren les cartes. La variable la canvio de valor abans de la funció Timeout amb condicions en funció de la dificultat que tingui la partida. Aquestes condicions també les he utilitzat per determinar quants punts es resten en fallar una parella de cartes.
+
+Per aplicar les opcions a la partida, he creat dues funcions que retornen els valors de dificultat i el nombre de parelles de cartes en el options.js. Posteriorment, he exportat la variable "options", que conté les funcions, al memory.js.
